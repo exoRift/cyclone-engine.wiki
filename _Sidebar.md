@@ -1,4 +1,4 @@
-<img class='icon' src='https://github.com/mets11rap/cyclone-engine/blob/master/assets/Splash.png' width='100' height='50'/>
+<img class='icon' src='https://github.com/mets11rap/cyclone-engine/blob/master/assets/Splash.png' width='200' height='100'/>
 
 ### Components
 ***
