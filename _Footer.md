@@ -1,1 +1,1 @@
-# <img class='icon' src='https://github.com/mets11rap/cyclone-engine/blob/master/assets/Icon.png' width='30' height='30'/> One of the best bot engines for Discord!
+# <img class='icon' src='https://github.com/mets11rap/cyclone-engine/blob/master/assets/Icon.png' width='40' height='40'/>One of the best bot engines for Discord!
