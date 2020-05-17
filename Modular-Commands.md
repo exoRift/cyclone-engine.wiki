@@ -28,4 +28,8 @@ const data = {
 
 module.exports = new Command(data)
 ```
-Now you can require the folder containing the commands and receive an array containing the commands
+Now you can require the folder containing the commands and receive an array containing the commands.
+
+This system speeds up development and makes your project aesthetically nicer
+
+![Filesystem example](https://raw.githubusercontent.com/mets11rap/cyclone-engine/master/assets/Wiki Filesystem Example.png)
