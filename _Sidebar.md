@@ -3,5 +3,3 @@
 ### Components
 ***
 [**tui.jsdoc-template**](https://github.com/exoRift/tui.jsdoc-template) (*Fork*)
-
-[**readmetables.jsdoc-template**](https://github.com/exoRift/readmetables.jsdoc-template)
