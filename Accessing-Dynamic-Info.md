@@ -1,5 +1,5 @@
 # Dynamic agent/handler info
-Say you want to access your attachments, commands, or blacklist in your command action. This can be done through the agent class that is passed to command actions.
+Say you want to access your attachments or commands in your command action. This can be done through the agent class that is passed to command actions.
 
 ```js
 new Command({
@@ -13,8 +13,9 @@ new Command({
 Info|Path
 -|-
 Client|`agent.client`
+Command Handler|`agent.commandHandler`
+Reaction Handler|`agent.reactionHandler`
 Attachments|`agent.attachments`
-User Blacklist|`agent.userBlacklist`
 Commands|`agent.commandHandler.getCommand('name')`
 Replacers|`agent.commandHandler.getReplacer('name')`
 React Commands|`agent.reactionHandler.getReactCommand('emoji')`
