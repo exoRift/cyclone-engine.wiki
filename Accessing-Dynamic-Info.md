@@ -19,3 +19,4 @@ Attachments|`agent.attachments`
 Commands|`agent.commandHandler.getCommand('name')`
 Replacers|`agent.commandHandler.getReplacer('name')`
 React Commands|`agent.reactionHandler.getReactCommand('emoji')`
+Guild Data|`agent.guildData`
