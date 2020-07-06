@@ -32,4 +32,4 @@ Now you can require the folder containing the commands and receive an array cont
 
 This system speeds up development and makes your project aesthetically nicer
 
-![Filesystem example](https://raw.githubusercontent.com/mets11rap/cyclone-engine/master/assets/Wiki Filesystem Example.png)
+![Filesystem example](https://raw.githubusercontent.com/mets11rap/cyclone-engine/master/assets/Wiki%20Filesystem%20Example.png)
