@@ -8,7 +8,9 @@ const agent = new Agent({
   token: TOKEN,
   options: {
     guildOptions: {
-      prefixes: { ['GUILD ID']: 'PREFIX' }
+      [GUILD_ID]: {
+        prefix: 'PREFIX'
+      }
     }
 })
 ```
