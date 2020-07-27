@@ -12,8 +12,10 @@ const agent = new Agent({
   token: TOKEN,
   options: {
     guildOptions: {
-      permissions: {
-        ROLE_ID: LEVEL
+      [GUILD_ID]: {
+        permissions: {
+          ROLE_ID: LEVEL
+        }
       }
     }
 })
